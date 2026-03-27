@@ -1,0 +1,12 @@
+C:\JOSÉ DÍAZ 24545\Examen Rápido\Examen Rápido\bin\Debug\Examen Rápido.exe.config
+C:\JOSÉ DÍAZ 24545\Examen Rápido\Examen Rápido\bin\Debug\Examen Rápido.exe
+C:\JOSÉ DÍAZ 24545\Examen Rápido\Examen Rápido\bin\Debug\Examen Rápido.pdb
+C:\JOSÉ DÍAZ 24545\Examen Rápido\Examen Rápido\bin\Debug\Examen Rápido.xml
+C:\JOSÉ DÍAZ 24545\Examen Rápido\Examen Rápido\obj\Debug\Examen Rápido.vbprojAssemblyReference.cache
+C:\JOSÉ DÍAZ 24545\Examen Rápido\Examen Rápido\obj\Debug\Examen_Rápido.Form1.resources
+C:\JOSÉ DÍAZ 24545\Examen Rápido\Examen Rápido\obj\Debug\Examen_Rápido.Resources.resources
+C:\JOSÉ DÍAZ 24545\Examen Rápido\Examen Rápido\obj\Debug\Examen Rápido.vbproj.GenerateResource.cache
+C:\JOSÉ DÍAZ 24545\Examen Rápido\Examen Rápido\obj\Debug\Examen Rápido.vbproj.CoreCompileInputs.cache
+C:\JOSÉ DÍAZ 24545\Examen Rápido\Examen Rápido\obj\Debug\Examen Rápido.exe
+C:\JOSÉ DÍAZ 24545\Examen Rápido\Examen Rápido\obj\Debug\Examen Rápido.xml
+C:\JOSÉ DÍAZ 24545\Examen Rápido\Examen Rápido\obj\Debug\Examen Rápido.pdb
